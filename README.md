@@ -4,6 +4,12 @@
 
 The database connection string is provided by the platform and available in the Squad Room project info. Use it with pgAdmin or DBeaver to inspect your schema locally.
 
+## Web API
+
+**WebApi URL:** https://webapi-6a2e74a0518ed06e07dbf7fds4-production.up.railway.app
+
+**Swagger API Tester URL:** https://webapi-6a2e74a0518ed06e07dbf7fds4-production.up.railway.app/swagger
+
 ## Google APIs (Gemini, Maps, Speech-to-Text)
 
 The backend can use a Google API key provided via the **GOOGLE_API_KEY** environment variable (set on Railway). Use it for Gemini LLM, Maps, and Speech-to-Text. Check **GET /api/google/status** and **GET /api/google/health** to verify the key is set and reachable.
